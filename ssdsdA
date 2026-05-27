@@ -1,0 +1,298 @@
+local games = {
+    -- Football Nation
+    [130956766435107] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/e6d5538362656edf"))()
+    end,
+
+    --- Volleyball Legends
+    [73956553001240] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/03b5f67c88aecfa8"))()
+    end,
+    [74691681039273] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/03b5f67c88aecfa8"))()
+    end,
+
+    --- Arsenal
+    [286090429]  = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/d259295a0f63e3c56bc2d912fe9e2333.lua"))()
+    end,
+        
+    -- Flag Football
+    [99588440661442] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/4fc79faad51a98dad2ab5d3c0eab69c0.lua"))()
+    end,
+    [129992427163618] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/4fc79faad51a98dad2ab5d3c0eab69c0.lua"))()
+    end,
+
+    --- Realistic-Basketball
+    [15441481660] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/7451f9e1c04b2b51"))()
+    end,
+    [17725704589] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/7451f9e1c04b2b51"))()
+    end,
+    [18281472820] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/7451f9e1c04b2b51"))()
+    end,
+    [1852333011] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/7451f9e1c04b2b51"))()
+    end,
+        
+    -- RH2
+    [6549794549] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/eca08a012b92359d38504f0ac07bbb87.lua"))()
+    end,
+    [6678600773] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/eca08a012b92359d38504f0ac07bbb87.lua"))()
+    end,
+    [8026790371] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/eca08a012b92359d38504f0ac07bbb87.lua"))()
+    end,
+    [15297128281] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/eca08a012b92359d38504f0ac07bbb87.lua"))()
+    end,
+    [13272886093] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/eca08a012b92359d38504f0ac07bbb87.lua"))()
+    end,
+    [6549794549] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/eca08a012b92359d38504f0ac07bbb87.lua"))()
+    end,
+
+    -- FF2
+    [8204899140] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/ad61b9bef729724b6cc6fc97deb5b1eb.lua"))()
+    end,
+
+    -- HSFB
+    [71514277408983] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/6f1cc790ab656233a6460b1bda94f159.lua"))()
+    end,
+    [74850719283629] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/6f1cc790ab656233a6460b1bda94f159.lua"))()
+    end,
+    [91090484699204] = function () 
+         loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/6f1cc790ab656233a6460b1bda94f159.lua"))()
+    end,
+
+    ---- Fps Flick
+    [136801880565837] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/8c579b477efe20de87173f1665a6a1f3.lua"))()
+    end,
+
+    -- Hoop Heroes
+    [94731501627163] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/f3b314549892194f"))()
+    end,
+    [103517318197871] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/f3b314549892194f"))()
+    end,
+    [94554987909916] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/f3b314549892194f"))()
+    end,
+
+    -- Phenom
+    [623694595] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/d56de0898da2184c"))()
+    end,
+    [3323729375] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/d56de0898da2184c"))()
+    end,
+
+    -- Hoop Nation
+    [15558033314] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/cf3f699e4f6b78e2871c53cd29178339.lua"))()
+    end,
+    [16128274392] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/cf3f699e4f6b78e2871c53cd29178339.lua"))()
+    end,
+    [16347334090] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/cf3f699e4f6b78e2871c53cd29178339.lua"))()
+    end,
+    [16382328381] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/cf3f699e4f6b78e2871c53cd29178339.lua"))()
+    end,
+
+    -- Playground Basketball
+    [18474291382] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/9cb609892ffb052870ca35275a44496a.lua"))()
+    end,
+    [18474349316] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/9cb609892ffb052870ca35275a44496a.lua"))()
+    end,
+    [18474347948] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/9cb609892ffb052870ca35275a44496a.lua"))()
+    end,
+    [18517963950] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/9cb609892ffb052870ca35275a44496a.lua"))()
+    end,
+    [18517967096] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/9cb609892ffb052870ca35275a44496a.lua"))()
+    end,
+    [106392426844067] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/9cb609892ffb052870ca35275a44496a.lua"))()
+    end,
+    [ 18474350348] = function()
+                loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/9cb609892ffb052870ca35275a44496a.lua"))()
+    end,
+
+
+    -- Basketball Legends
+    [14259168147] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/93501027e37a84de072b7c843ace8073.lua"))()
+    end,
+    [71832465156084] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/93501027e37a84de072b7c843ace8073.lua"))()
+    end,
+
+    -- Park Mode
+    [14386691987] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/93501027e37a84de072b7c843ace8073.lua"))()
+    end,
+    --drill city 
+    [82973335539389] = function ()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/lyznhubcontroll/drillcitylyznhubpaidverisaon/refs/heads/main/drillcitylyznhub"))();
+    end,
+     ----arena football 
+     [2714538896] = function ()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/lyznhubcontroll/lyznhubpaidverisonareafootball/refs/heads/main/lyznhubpaidverisonarenafootvall"))();
+     end,
+
+    -- Arcade Basketball
+    [134558434771720] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/8428c7e4d08e2a1d121d035c5a06a51f.lua"))()
+    end, 
+
+    -- Hoopz
+    [6229116934] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/0b5d8d4c70eb6117ce738379495bdea5.lua"))()
+    end,
+
+    ---frissbee
+    [74417929205699] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/8428c7e4d08e2a1d121d035c5a06a51f.lua"))()
+    end,
+
+    -- Hoops Life
+    [17483792958] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/5391eba97cbdebd4"))()
+    end,
+    [18894472013] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/5391eba97cbdebd4"))()
+    end,
+    [16996050230] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/5391eba97cbdebd4"))()
+    end,
+
+    -- RBW5
+    [85959597177250] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/e100c4602c4dcb4396d0565415734b07.lua"))()
+    end,
+    [15800299024] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/e100c4602c4dcb4396d0565415734b07.lua"))()
+    end,
+
+    -- Cfb
+    [14839650434] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/1dbb87c24a9a98e24460b9fd3a9cc3b7.lua"))()
+    end,
+    [72118582190041] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/1dbb87c24a9a98e24460b9fd3a9cc3b7.lua"))()
+    end,
+
+    -- Rivals
+    [17625359962] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/c1f4ef94861d01b7"))()
+    end,
+    [117398147513099] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/c1f4ef94861d01b7"))()
+    end,
+
+    -- Football Duels
+    [7138657319] = function()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/b22eb326ef8b5db4"))()
+    end,
+
+    -- UF
+    [4940687511] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/47c150994f0a687989590dcfe79e9817.lua"))()
+    end,
+    [14801724413] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/47c150994f0a687989590dcfe79e9817.lua"))()
+    end,
+    [13834702475] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/47c150994f0a687989590dcfe79e9817.lua"))()
+    end,
+    [17685181130] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/47c150994f0a687989590dcfe79e9817.lua"))()
+    end,
+    [13415948659] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/47c150994f0a687989590dcfe79e9817.lua"))()
+    end,
+
+    -- Infinity fb
+    [14916849806] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/e40afd41fbaf5385c3360c26f8138395.lua"))()
+    end,
+    [14916862498] = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/e40afd41fbaf5385c3360c26f8138395.lua"))()
+    end,
+
+    -- Elite basketball
+    [106833517320868] = function ()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/3563dad7c82fa6b0176a1f277a64d2e7.lua"))()
+    end,    
+
+    -- nb chamsps
+    [101271234790940] = function ()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/4215795d84e79043"))()
+    end,
+    [106313794065284] = function ()
+        loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/4215795d84e79043"))()
+    end,
+
+    -- Headtap
+    [12781634259] = function ()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/9b50fb75aca5955505aa0aa662cbe67f.lua"))()
+    end,
+
+    -- fb legends
+    [106369098454999] = function ()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/9358cca5744cf02061aee3106e2ea779.lua"))()
+    end,
+    [106089149785743] = function ()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/9358cca5744cf02061aee3106e2ea779.lua"))()
+    end,
+    ---DEEP DOWN 
+    [131756752872026] = function ()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/8a01656128416d92dde8d0e7554e3f8a.lua"))()
+    end,
+    --- Philly streets
+    [130700367963690] = function () 
+      loadstring(game:HttpGet("https://vss.pandadevelopment.net/virtual/file/61fe68a9b2b043e9"))()
+    end,
+    ---Superstar baseball
+    [101432174163538] = function ()
+        loadstring(game:HttpGet("https://vss.pandadevelopment.net/virtual/file/3bd4e4ace8c74d7b"))()
+    end,
+    ---ps2
+    [130700367963690] = function () 
+        loadstring(game:HttpGet("https://vss.pandadevelopment.net/virtual/file/5374475310ee4f8c"))()
+    end,
+
+    ---south bronx
+    [10179538382] = function () 
+        loadstring(game:HttpGet("https://vss.pandadevelopment.net/virtual/file/19861ea8a6a14845"))()
+    end,
+    [13643807539] = function () 
+        loadstring(game:HttpGet("https://vss.pandadevelopment.net/virtual/file/19861ea8a6a14845"))()
+    end,
+
+}
+
+local placeId = game.PlaceId
+if games[placeId] then
+    games[placeId]()
+else
+    warn("No script found for this game ID:", placeId)
+end
